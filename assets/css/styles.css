@@ -1,0 +1,142 @@
+/* ===== SMOOTH THEME TRANSITIONS ===== */
+
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ===== BASE: DARK MODE (deep, warm, cozy) ===== */
+
+:root {
+  --bg-color: #0f0e0d;
+  --surface-color: #181512;
+  --text-color: #f1e7d0;
+  --muted-text: #bca989;
+  --accent-color: #e3a86b;
+  --link-color: #ffcc89;
+  --link-hover: #ffdca8;
+  --shadow-color: rgba(0, 0, 0, 0.6);
+}
+
+/* General background & text */
+
+body {
+  background: linear-gradient(145deg, var(--bg-color), var(--surface-color));
+  color: var(--text-color);
+}
+
+/* Transparent structural elements */
+
+.container, .card, section, header, footer, main, article, .navbar, .navbar .container {
+  background: transparent !important;
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  box-shadow: none;
+}
+
+/* Headings & text */
+
+h1, h2, h3, h4 {
+  color: var(--accent-color);
+}
+
+p, span, li, small, em, strong, code {
+  color: var(--muted-text);
+}
+
+/* Links */
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+/* Buttons */
+
+button, .btn {
+  background: var(--accent-color);
+  color: #1a1007;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(227, 168, 107, 0.6);
+}
+
+button:hover, .btn:hover {
+  box-shadow: 0 0 18px rgba(227, 168, 107, 0.8);
+  transform: translateY(-1px);
+}
+
+/* ===== LIGHT MODE (warm, soft) ===== */
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg-color: #f6efe6;
+    --surface-color: #fff9f4;
+    --text-color: #3b2a1a;
+    --muted-text: #6e5645;
+    --accent-color: #c26e00;
+    --link-color: #c26e00;
+    --link-hover: #a55700;
+    --border-color: #e0d2c4;
+    --shadow-color: rgba(0, 0, 0, 0.08);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  body {
+    background: linear-gradient(145deg, var(--bg-color), var(--surface-color));
+    color: var(--text-color);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  .container, .card, section, header, footer, main, article, .navbar, .navbar .container {
+    background: transparent !important;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    box-shadow: none;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  h1, h2, h3, h4 {
+    color: var(--accent-color);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  p, span, li, small, em, strong, code {
+    color: var(--muted-text);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  a {
+    color: var(--link-color);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  a:hover {
+    color: var(--link-hover);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  button, .btn {
+    background: var(--accent-color);
+    color: #fffaf5;
+    box-shadow: 0 0 8px rgba(194, 110, 0, 0.4);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  button:hover, .btn:hover {
+    box-shadow: 0 0 14px rgba(194, 110, 0, 0.6);
+  }
+}
+

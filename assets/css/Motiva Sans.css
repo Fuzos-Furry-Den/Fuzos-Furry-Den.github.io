@@ -1,0 +1,8 @@
+@font-face {
+	font-family: 'Motiva Sans';
+	src: url(../../assets/fonts/Motiva%20Sans-2684514f011fe09342d03ce6f0892893.woff2) format('woff2'),
+	url(../../assets/fonts/Motiva%20Sans-ba903cae7c4e5d8985aa5bc239994eed.woff) format('woff');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
